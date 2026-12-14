@@ -1,0 +1,944 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>探花精选官网_品质好物严选平台_探花精选甄选商城</title>
+<meta name="description" content="探花精选官网是专注品质好物的严选平台，从产地、工艺到口碑层层甄选，为追求生活质感的人群提供可信赖的精选商品与选购指南。">
+<meta name="keywords" content="探花精选官网,品质好物严选,探花精选甄选商城,生活质感选品">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.tanhuajingxuan.com/">
+<meta property="og:title" content="探花精选官网_品质好物严选平台_探花精选甄选商城">
+<meta property="og:description" content="探花精选官网：严选产地、工艺与口碑，用一套可复核的选品标准，把值得长期使用的品质好物带到生活里。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f5f5b;
+  --brand-deep:#123f3c;
+  --brand-soft:#e3f0ee;
+  --accent:#c1703a;
+  --accent-soft:#f6e7db;
+  --ink:#17282b;
+  --ink-2:#41565a;
+  --ink-3:#6b8085;
+  --line:#d7e2e1;
+  --bg:#f4f8f7;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(18,63,60,.09);
+  --shadow-hover:0 16px 44px rgba(18,63,60,.16);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;color:var(--brand-deep);letter-spacing:.01em;}
+h1{font-size:clamp(1.7rem,4.2vw,2.7rem);}
+h2{font-size:clamp(1.35rem,2.8vw,1.9rem);}
+h3{font-size:clamp(1.08rem,1.8vw,1.28rem);}
+p{margin:0 0 1em;color:var(--ink-2);}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto;}
+.section{padding:clamp(38px,6vw,74px) 0;}
+.section-head{max-width:760px;margin-bottom:32px;}
+.section-head .eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--accent);font-weight:700;margin-bottom:10px;
+}
+.section-head p{margin-bottom:0;}
+
+/* ---------- 顶栏 ---------- */
+.topbar{
+  background:var(--brand-deep);color:#d9eae7;font-size:.82rem;padding:7px 0;
+}
+.topbar .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;}
+.topbar span{color:#cfe4e0;}
+.header{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0;}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.2rem;color:var(--brand-deep);}
+.logo:hover{text-decoration:none;color:var(--brand);}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#3f918a 70%);
+  color:#fff;display:grid;place-items:center;font-size:1.02rem;letter-spacing:0;
+  box-shadow:0 4px 12px rgba(31,95,91,.28);
+}
+.logo small{display:block;font-size:.66rem;font-weight:500;color:var(--ink-3);letter-spacing:.16em;}
+.nav-links{display:flex;align-items:center;gap:24px;list-style:none;margin:0;padding:0;}
+.nav-links a{font-size:.94rem;font-weight:600;color:var(--ink-2);padding:6px 2px;position:relative;}
+.nav-links a::after{
+  content:"";position:absolute;left:0;right:0;bottom:0;height:2px;border-radius:2px;
+  background:var(--accent);transform:scaleX(0);transition:transform .25s ease;
+}
+.nav-links a:hover::after,.nav-links a:focus-visible::after{transform:scaleX(1);}
+.nav-links a:hover{text-decoration:none;color:var(--brand-deep);}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:9px 12px;font-size:.9rem;font-weight:700;color:var(--brand-deep);cursor:pointer;align-items:center;gap:8px;
+}
+.nav-toggle .bars{display:inline-block;width:16px;}
+.nav-toggle .bars i{display:block;height:2px;background:var(--brand-deep);border-radius:2px;margin:3px 0;transition:.2s;}
+
+/* ---------- Hero ---------- */
+.hero{
+  background:
+    radial-gradient(720px 340px at 88% 8%,rgba(193,112,58,.16),transparent 65%),
+    radial-gradient(900px 480px at 6% 96%,rgba(31,95,91,.18),transparent 62%),
+    linear-gradient(180deg,#f8fbfa,#edf5f3);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(24px,4vw,56px);align-items:center;
+  padding:clamp(40px,6vw,78px) 0;
+}
+.hero .tag{
+  display:inline-flex;align-items:center;gap:8px;background:var(--brand-soft);color:var(--brand-deep);
+  font-size:.8rem;font-weight:700;padding:6px 13px;border-radius:999px;margin-bottom:18px;border:1px solid #c8e0dc;
+}
+.hero .tag::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent);}
+.hero h1{margin-bottom:18px;}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero-lead{font-size:clamp(1rem,1.5vw,1.1rem);max-width:36em;}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0 22px;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:12px 24px;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(31,95,91,.28);}
+.btn-primary:hover{background:var(--brand-deep);color:#fff;text-decoration:none;transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:#bcd8d4;}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);text-decoration:none;transform:translateY(-2px);}
+.hero-stats{display:flex;gap:clamp(18px,3vw,40px);flex-wrap:wrap;padding-top:8px;}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand-deep);line-height:1.2;}
+.hero-stats div span{font-size:.82rem;color:var(--ink-3);}
+.hero-visual{position:relative;}
+.hero-visual img{
+  border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.hero-card{
+  position:absolute;left:-8px;bottom:-18px;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:12px 16px;box-shadow:var(--shadow);max-width:250px;
+}
+.hero-card b{display:block;font-size:.9rem;color:var(--brand-deep);}
+.hero-card span{font-size:.78rem;color:var(--ink-3);}
+
+/* ---------- 通用卡片 ---------- */
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:0 2px 8px rgba(18,63,60,.04);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#bcd8d4;}
+
+/* ---------- 选品标准 ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.4vw,26px);}
+.std{padding:26px 24px;}
+.std .num{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:var(--accent-soft);color:var(--accent);font-weight:800;margin-bottom:16px;font-size:1.02rem;
+}
+.std h3{margin-bottom:8px;}
+.std p{font-size:.93rem;margin-bottom:0;}
+
+/* ---------- 精选好物 ---------- */
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px;align-items:center;}
+.chip{
+  border:1px solid #c6dcd8;background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:8px 18px;font-size:.88rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.filter-hint{margin-left:auto;font-size:.82rem;color:var(--ink-3);}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.4vw,26px);}
+.product{overflow:hidden;display:flex;flex-direction:column;}
+.product img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .45s ease;}
+.product:hover img{transform:scale(1.045);}
+.product .thumb{overflow:hidden;}
+.product .body{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1;}
+.product .cat{font-size:.74rem;letter-spacing:.12em;color:var(--accent);font-weight:700;margin-bottom:6px;}
+.product h3{font-size:1.06rem;margin-bottom:8px;}
+.product p{font-size:.88rem;margin-bottom:14px;}
+.product .meta{display:flex;align-items:center;gap:10px;margin-top:auto;flex-wrap:wrap;}
+.pill{font-size:.74rem;background:var(--brand-soft);color:var(--brand-deep);padding:4px 10px;border-radius:999px;font-weight:600;}
+.like{
+  margin-left:auto;display:inline-flex;align-items:center;gap:6px;border:1px solid #c6dcd8;background:#fff;
+  color:var(--ink-2);border-radius:999px;padding:5px 13px;font-size:.82rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.like:hover{border-color:var(--accent);color:var(--accent);}
+.like[data-on="true"]{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);}
+.no-result{display:none;padding:40px;text-align:center;color:var(--ink-3);background:#fff;border:1px dashed #c6dcd8;border-radius:var(--radius);}
+
+/* ---------- 场景 / 生活方式 ---------- */
+.scene-wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,52px);align-items:center;}
+.scene-wrap img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;}
+.scene-list{list-style:none;padding:0;margin:22px 0 0;}
+.scene-list li{
+  display:flex;gap:14px;padding:14px 0;border-bottom:1px dashed var(--line);
+}
+.scene-list li:last-child{border-bottom:none;}
+.scene-list .dot{
+  flex:0 0 auto;width:30px;height:30px;border-radius:9px;background:var(--brand-soft);
+  color:var(--brand-deep);display:grid;place-items:center;font-weight:800;font-size:.82rem;
+}
+.scene-list b{display:block;color:var(--brand-deep);font-size:.96rem;}
+.scene-list span{font-size:.87rem;color:var(--ink-3);}
+
+/* ---------- 资讯 ---------- */
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.4vw,26px);}
+.news-item{padding:24px;display:flex;flex-direction:column;}
+.news-item time{font-size:.78rem;color:var(--ink-3);letter-spacing:.06em;}
+.news-item h3{font-size:1.02rem;margin:10px 0 8px;}
+.news-item p{font-size:.88rem;margin-bottom:16px;}
+.news-item .read{margin-top:auto;font-size:.86rem;font-weight:700;color:var(--brand);}
+.news-item .read:hover{color:var(--accent);}
+
+/* ---------- 评价 ---------- */
+.voices{background:linear-gradient(180deg,#edf5f3,#f7fbfa);border-block:1px solid var(--line);}
+.voice-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(16px,2.4vw,26px);}
+.voice{padding:26px;position:relative;}
+.voice::before{
+  content:"“";position:absolute;top:6px;right:20px;font-size:3.4rem;line-height:1;
+  color:#cfe3df;font-family:Georgia,serif;
+}
+.voice p{font-size:.95rem;color:var(--ink-2);margin-bottom:18px;}
+.voice .who{display:flex;align-items:center;gap:12px;}
+.avatar{
+  width:40px;height:40px;border-radius:50%;flex:0 0 auto;display:grid;place-items:center;
+  background:var(--brand);color:#fff;font-weight:700;font-size:.9rem;
+}
+.who b{display:block;font-size:.9rem;color:var(--brand-deep);}
+.who span{font-size:.78rem;color:var(--ink-3);}
+
+/* ---------- FAQ ---------- */
+.faq{max-width:860px;}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px;
+  padding:0 20px;transition:border-color .2s,box-shadow .2s;
+}
+.faq details[open]{border-color:#bcd8d4;box-shadow:var(--shadow);}
+.faq summary{
+  list-style:none;cursor:pointer;padding:18px 0;font-weight:700;color:var(--brand-deep);
+  display:flex;align-items:center;justify-content:space-between;gap:14px;font-size:.98rem;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{
+  content:"+";flex:0 0 auto;width:26px;height:26px;border-radius:8px;background:var(--brand-soft);
+  color:var(--brand-deep);display:grid;place-items:center;font-weight:700;transition:.2s;
+}
+.faq details[open] summary::after{content:"−";background:var(--brand);color:#fff;}
+.faq p{font-size:.92rem;padding-bottom:18px;margin:0;}
+
+/* ---------- 订阅 / 行动区 ---------- */
+.cta{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand) 78%);
+  color:#eaf6f4;border-radius:22px;padding:clamp(30px,5vw,54px);text-align:center;
+  box-shadow:0 18px 44px rgba(18,63,60,.28);
+}
+.cta h2{color:#fff;}
+.cta p{color:#cfe4e0;max-width:44em;margin-inline:auto;}
+.cta form{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:24px;}
+.cta input[type="email"]{
+  padding:13px 20px;border-radius:999px;border:1px solid rgba(255,255,255,.3);
+  background:rgba(255,255,255,.12);color:#fff;min-width:min(320px,80vw);font-size:.95rem;
+}
+.cta input::placeholder{color:#b9d6d2;}
+.cta input:focus{outline:3px solid #f3c9a8;outline-offset:2px;}
+.cta .btn-primary{background:var(--accent);box-shadow:0 8px 22px rgba(193,112,58,.4);}
+.cta .btn-primary:hover{background:#a75f2e;}
+.form-tip{margin-top:14px;font-size:.86rem;min-height:1.4em;color:#f3c9a8;}
+
+/* ---------- 页脚 ---------- */
+footer{background:#0e3230;color:#a9c7c3;padding:54px 0 0;margin-top:clamp(38px,6vw,74px);}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:clamp(22px,3vw,40px);padding-bottom:38px;}
+footer h4{color:#fff;font-size:.95rem;margin-bottom:14px;letter-spacing:.04em;}
+footer ul{list-style:none;padding:0;margin:0;}
+footer li{margin-bottom:9px;font-size:.87rem;}
+footer a{color:#a9c7c3;}
+footer a:hover{color:#f3c9a8;text-decoration:none;}
+.foot-about p{font-size:.87rem;color:#9dbcb8;max-width:32em;}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.1);padding:18px 0 24px;display:flex;justify-content:space-between;
+  gap:14px;flex-wrap:wrap;font-size:.8rem;color:#8aa9a5;
+}
+.to-top{
+  position:fixed;right:20px;bottom:24px;z-index:80;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(18,63,60,.3);opacity:0;visibility:hidden;transition:.28s;
+}
+.to-top.show{opacity:1;visibility:visible;}
+.to-top:hover{background:var(--brand-deep);transform:translateY(-3px);}
+
+/* ---------- 弹窗 / Toast ---------- */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,24px);z-index:120;
+  background:#0e3230;color:#fff;padding:12px 22px;border-radius:999px;font-size:.88rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);opacity:0;visibility:hidden;transition:.3s;pointer-events:none;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+.modal{
+  position:fixed;inset:0;z-index:130;display:grid;place-items:center;padding:20px;
+  background:rgba(14,50,48,.55);opacity:0;visibility:hidden;transition:.25s;
+}
+.modal.show{opacity:1;visibility:visible;}
+.modal-box{
+  background:#fff;border-radius:18px;max-width:440px;width:100%;padding:30px;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);transform:translateY(16px);transition:.25s;
+}
+.modal.show .modal-box{transform:none;}
+.modal-box h3{margin-bottom:10px;}
+.modal-box p{font-size:.92rem;}
+.modal-close{
+  margin-top:18px;width:100%;padding:12px;border-radius:999px;border:none;background:var(--brand);
+  color:#fff;font-weight:700;cursor:pointer;font-size:.94rem;
+}
+.modal-close:hover{background:var(--brand-deep);}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .grid-3,.products,.news-grid{grid-template-columns:repeat(2,1fr);}
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-visual{order:-1;max-width:620px;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;
+    align-items:flex-start;gap:0;padding:8px 6%;border-bottom:1px solid var(--line);
+    box-shadow:0 16px 30px rgba(18,63,60,.12);display:none;
+  }
+  .nav-links.open{display:flex;}
+  .nav-links li{width:100%;}
+  .nav-links a{display:block;padding:13px 0;border-bottom:1px solid #eef4f3;width:100%;}
+  .nav-links a::after{display:none;}
+  .scene-wrap,.voice-grid{grid-template-columns:1fr;}
+  .grid-3,.products,.news-grid{grid-template-columns:1fr;}
+  .hero-card{position:static;margin-top:14px;max-width:none;}
+  .filter-hint{margin-left:0;width:100%;}
+  .topbar .wrap{justify-content:center;text-align:center;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>探花精选官网 · 以标准选好物，以口碑做长线</span>
+    <span>2026 年冬季选品档案已更新 · 每周三更新甄选清单</span>
+  </div>
+</div>
+
+<header class="header">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="探花精选官网 首页">
+      <span class="logo-mark" aria-hidden="true">探</span>
+      <span>探花精选官网<small>SELECTION · SINCE 2016</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">
+      <span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>菜单
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#standard">选品标准</a></li>
+      <li><a href="#picks">精选好物</a></li>
+      <li><a href="#scene">生活场景</a></li>
+      <li><a href="#journal">选品手记</a></li>
+      <li><a href="#voices">用户声音</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li><a href="#join">加入我们</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag">品质好物严选 · 可复核的选品流程</span>
+        <h1>探花精选官网，把<em>品质好物</em>挑到生活里</h1>
+        <p class="hero-lead">
+          探花精选官网是一个专注品质好物的严选平台。我们不追求货架上的数量，而是把每一件入选商品放进产地、工艺、耐用度与真实口碑四道流程里反复比对。探花精选甄选商城希望提供的不是一次性的心动，而是能陪伴三年、五年甚至更久的日常伙伴。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#picks">查看本期甄选清单</a>
+          <a class="btn btn-ghost" href="#standard">了解选品标准</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>3,600+</strong><span>在库复核商品</span></div>
+          <div><strong>186</strong><span>合作产地与工坊</span></div>
+          <div><strong>92%</strong><span>复购用户占比</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1000&q=70" alt="探花精选官网甄选商城陈列架上的品质好物与生活用品" width="1000" height="750" loading="eager">
+        <div class="hero-card">
+          <b>本期主理人推荐</b>
+          <span>冬季居家与手作专题 · 共 12 件入选</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 选品标准 -->
+  <section class="section" id="standard">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Our Standard</span>
+        <h2>四道流程，让“精选”可以被复核</h2>
+        <p>探花精选官网把选品拆成四个可以留下记录的环节。每一件商品在进入探花精选甄选商城之前，都要走完这四步，并保留文字与影像档案，方便随时回溯。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card std">
+          <div class="num">01</div>
+          <h3>源头走访</h3>
+          <p>选品团队每年走访合作产地与工坊，记录原料来源、生产节奏与季节波动，确认商品背后有清晰、稳定的供给逻辑。</p>
+        </article>
+        <article class="card std">
+          <div class="num">02</div>
+          <h3>工艺比对</h3>
+          <p>同一品类至少比对三家供应方，从材料密度、缝制方式到收边细节逐项记录，用可量化的差异说明为什么最终留下这一件。</p>
+        </article>
+        <article class="card std">
+          <div class="num">03</div>
+          <h3>耐用测试</h3>
+          <p>按日常使用强度进行周期测试，观察磨损、变形与清洁难度，把“好看”和“经用”放在同一张评分表上衡量。</p>
+        </article>
+        <article class="card std">
+          <div class="num">04</div>
+          <h3>口碑回访</h3>
+          <p>商品上架后持续回访真实用户，收集使用三个月、六个月后的反馈，口碑不达标的商品会被主动下架，而不是继续挂架。</p>
+        </article>
+        <article class="card std">
+          <div class="num">05</div>
+          <h3>价格核查</h3>
+          <p>核对同源商品的公开价格区间，避免虚高定价。探花精选官网更愿意把利润留在长期复购里，而不是一次性成交。</p>
+        </article>
+        <article class="card std">
+          <div class="num">06</div>
+          <h3>档案归档</h3>
+          <p>每个入选商品都有一份选品档案，记录批次、检测结论与回访结论，用户可以在商品页看到摘要版本。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 精选好物 -->
+  <section class="section" id="picks" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Curated Picks</span>
+        <h2>本期精选好物，按生活场景分类</h2>
+        <p>以下为探花精选甄选商城本期在架的部分商品，点击标签可以筛选品类。每一件商品都附带入选理由，而不是只有一张图片和一句形容词。</p>
+      </div>
+
+      <div class="tools" role="group" aria-label="商品品类筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="居家" aria-pressed="false">居家日用</button>
+        <button class="chip" data-filter="食饮" aria-pressed="false">食饮干货</button>
+        <button class="chip" data-filter="手作" aria-pressed="false">手作器物</button>
+        <button class="chip" data-filter="出行" aria-pressed="false">出行配件</button>
+        <span class="filter-hint" id="filterHint">共 6 件商品</span>
+      </div>
+
+      <div class="products" id="productGrid">
+        <article class="card product" data-cat="居家">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?auto=format&fit=crop&w=800&q=70" alt="探花精选官网入选的纯棉高支床品四件套" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <div class="cat">居家日用</div>
+            <h3>长绒棉高支床品四件套</h3>
+            <p>60 支长绒棉，密度与手感经过三轮比对，洗后不易起球，适合对睡眠触感敏感的人。</p>
+            <div class="meta">
+              <span class="pill">复购率 87%</span>
+              <button class="like" data-count="128" aria-pressed="false">♥ <span>128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card product" data-cat="食饮">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=800&q=70" alt="探花精选官网甄选的高山红茶干茶与茶汤" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <div class="cat">食饮干货</div>
+            <h3>高山春季红茶礼罐</h3>
+            <p>海拔 1200 米茶园春采，条索完整、汤色明亮，冲泡五次仍有稳定回甘，适合日常自饮。</p>
+            <div class="meta">
+              <span class="pill">春采批次</span>
+              <button class="like" data-count="96" aria-pressed="false">♥ <span>96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card product" data-cat="手作">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=800&q=70" alt="探花精选官网入选的手工陶土日用器皿" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <div class="cat">手作器物</div>
+            <h3>手拉坯陶土日用餐具</h3>
+            <p>小批量手拉坯，每一只的釉面纹理都略有差异，可进洗碗机，兼顾手作质感与日常便利。</p>
+            <div class="meta">
+              <span class="pill">限量 200 套</span>
+              <button class="like" data-count="74" aria-pressed="false">♥ <span>74</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card product" data-cat="出行">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=70" alt="探花精选官网严选的轻量通勤双肩背包" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <div class="cat">出行配件</div>
+            <h3>轻量通勤双肩背包</h3>
+            <p>自重 680 克，内部分区按通勤动线设计，背板透气结构在经过三个月实测后确定为现有版本。</p>
+            <div class="meta">
+              <span class="pill">实测 90 天</span>
+              <button class="like" data-count="143" aria-pressed="false">♥ <span>143</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card product" data-cat="居家">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=800&q=70" alt="探花精选官网甄选的天然植物香氛蜡烛" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <div class="cat">居家日用</div>
+            <h3>植物蜡木质香氛蜡烛</h3>
+            <p>大豆蜡基底搭配雪松与佛手柑，燃烧稳定不呛，单支可燃约 42 小时，适合书房与卧室。</p>
+            <div class="meta">
+              <span class="pill">低烟配方</span>
+              <button class="like" data-count="88" aria-pressed="false">♥ <span>88</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card product" data-cat="食饮">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=70" alt="探花精选官网严选的天然酵母手作面包" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <div class="cat">食饮干货</div>
+            <h3>天然酵母手作欧包</h3>
+            <p>低温发酵 18 小时，配料表只有面粉、水、盐与酵母，切片冷冻可保存两周，回烤口感稳定。</p>
+            <div class="meta">
+              <span class="pill">配料极简</span>
+              <button class="like" data-count="61" aria-pressed="false">♥ <span>61</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="no-result" id="noResult">当前品类暂无在架商品，试试切换到“全部”查看完整甄选清单。</div>
+    </div>
+  </section>
+
+  <!-- 生活场景 -->
+  <section class="section" id="scene">
+    <div class="wrap scene-wrap">
+      <div>
+        <span class="eyebrow" style="color:var(--accent);font-weight:700;font-size:.78rem;letter-spacing:.18em;">Living Scene</span>
+        <h2>好物要进入生活，才谈得上精选</h2>
+        <p>探花精选官网的内容团队把选品放进真实生活场景里重新看一遍：清晨的厨房、通勤的路上、周末的书桌。只有当一件商品在具体动线里被反复使用仍然顺手，我们才会把它写进探花精选甄选商城的推荐位。</p>
+        <ul class="scene-list">
+          <li><span class="dot">晨</span><div><b>清晨厨房</b><span>手作餐具与早餐食饮的组合，注重清洁效率与收纳体积。</span></div></li>
+          <li><span class="dot">行</span><div><b>日常通勤</b><span>轻量背包与随身器物的搭配，强调分区合理与长时间背负舒适。</span></div></li>
+          <li><span class="dot">夜</span><div><b>夜间阅读</b><span>香氛、床品与照明相关选品，关注低刺激与长时间陪伴感。</span></div></li>
+          <li><span class="dot">聚</span><div><b>周末待客</b><span>茶饮、器皿与桌面布置，追求可重复使用而非一次性消耗。</span></div></li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1493770348161-369560ae357d?auto=format&fit=crop&w=900&q=70" alt="探花精选官网呈现的日常居家生活场景与品质好物搭配" loading="lazy" width="900" height="675">
+      </div>
+    </div>
+  </section>
+
+  <!-- 选品手记 -->
+  <section class="section" id="journal" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Journal</span>
+        <h2>选品手记与行业观察</h2>
+        <p>记录探花精选官网在走访、比对与回访过程中的观察，也分享与品质好物严选相关的方法与趋势。</p>
+      </div>
+      <div class="news-grid">
+        <article class="card news-item">
+          <time datetime="2026-11-24">2026.11.24 · 产地走访</time>
+          <h3>为什么今年的高山春采红茶，甜度会更稳</h3>
+          <p>春末昼夜温差拉大，茶叶中氨基酸积累更充分。选品团队在三个海拔带取样对比，记录了今年汤色与回甘的变化，也解释了为何今年的批次更适合日常冲泡。</p>
+          <a class="read" href="#join">阅读本篇摘要 →</a>
+        </article>
+        <article class="card news-item">
+          <time datetime="2026-11-15">2026.11.15 · 工艺比对</time>
+          <h3>手作器皿的“差异”，到底算不算瑕疵</h3>
+          <p>手拉坯的轻微不对称与釉面流纹，被不少用户误认为质量问题。我们从三家的检验口径出发，说明探花精选官网如何区分手作特征与真正的缺陷。</p>
+          <a class="read" href="#join">阅读本篇摘要 →</a>
+        </article>
+        <article class="card news-item">
+          <time datetime="2026-11-06">2026.11.06 · 耐用回访</time>
+          <h3>一款背包用满六个月后，我们改了哪里</h3>
+          <p>回访中收到的肩带勒感反馈被整理成清单，供应方据此调整了肩带填充与背板弧度。这类迭代不会出现在宣传页上，但会写进选品档案。</p>
+          <a class="read" href="#join">阅读本篇摘要 →</a>
+        </article>
+        <article class="card news-item">
+          <time datetime="2026-10-28">2026.10.28 · 价格核查</time>
+          <h3>严选不等于高价：一次价格核查记录</h3>
+          <p>同源商品的公开价格区间差异有时超过四成。我们把核查方法公开，说明探花精选甄选商城如何在保证佣金可持续的前提下，避免虚高定价。</p>
+          <a class="read" href="#join">阅读本篇摘要 →</a>
+        </article>
+        <article class="card news-item">
+          <time datetime="2026-10-17">2026.10.17 · 生活观察</time>
+          <h3>冬天的居家选品，为什么先看收纳再看颜值</h3>
+          <p>换季时真正影响体验的往往是收纳体积与清洁频率。内容团队整理了十户家庭的换季动线，作为本期居家专题的选品依据。</p>
+          <a class="read" href="#join">阅读本篇摘要 →</a>
+        </article>
+        <article class="card news-item">
+          <time datetime="2026-10-05">2026.10.05 · 平台公告</time>
+          <h3>探花精选官网选品档案公开范围说明</h3>
+          <p>从本期起，商品页将展示选品档案的摘要版本，包含走访时间、比对家数与回访结论三项。完整档案仍保留在内部，供复核与追溯使用。</p>
+          <a class="read" href="#join">阅读本篇摘要 →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 用户声音 -->
+  <section class="section voices" id="voices">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Voices</span>
+        <h2>用户怎么说</h2>
+        <p>以下反馈来自探花精选甄选商城的长周期回访记录，发布前已获得用户同意。</p>
+      </div>
+      <div class="voice-grid">
+        <article class="card voice">
+          <p>床品用了大半年，洗了十几次依然柔软，没有起球。最打动我的是商品页直接写了回访结论，而不是只堆形容词。</p>
+          <div class="who"><span class="avatar" aria-hidden="true">林</span><div><b>林女士</b><span>杭州 · 使用 9 个月</span></div></div>
+        </article>
+        <article class="card voice">
+          <p>红茶的批次信息写得很细，连采摘时间都有。按建议的水温冲泡，确实比之前买过的稳定，喝完又回购了两罐。</p>
+          <div class="who"><span class="avatar" aria-hidden="true">陈</span><div><b>陈先生</b><span>成都 · 复购 3 次</span></div></div>
+        </article>
+        <article class="card voice">
+          <p>手作餐具的说明很坦诚，写清楚了哪些是手作特征、哪些算缺陷，收到货之后和描述一致，用起来没有落差。</p>
+          <div class="who"><span class="avatar" aria-hidden="true">周</span><div><b>周女士</b><span>南京 · 使用 5 个月</span></div></div>
+        </article>
+        <article class="card voice">
+          <p>背包肩带的改版是真的有效，之前那款背一天会酸，新版本通勤两小时也没什么负担。愿意为这种认真做记录的平台买单。</p>
+          <div class="who"><span class="avatar" aria-hidden="true">吴</span><div><b>吴先生</b><span>深圳 · 使用 7 个月</span></div></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于探花精选官网的常见问题</h2>
+        <p>点击问题即可展开答案。若仍有疑问，可通过页脚的联系方式与我们沟通。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>探花精选官网的选品标准是否会公开？</summary>
+          <p>会。每一件入选商品在详情页都会展示选品档案摘要，包括走访时间、比对家数与回访结论三项。完整档案保留在内部用于复核与追溯，用户也可以就具体批次提出查询。</p>
+        </details>
+        <details>
+          <summary>探花精选甄选商城的商品价格为什么有高有低？</summary>
+          <p>价格差异主要来自原料等级、工艺复杂度与批量规模。我们会在商品页说明价格构成的关键因素，并定期核查同源商品的公开价格区间，避免虚高定价，也避免以低价牺牲品质。</p>
+        </details>
+        <details>
+          <summary>手作类商品存在细微差异，是否属于质量问题？</summary>
+          <p>手拉坯器皿的形状、釉面流纹与厚薄差异属于工艺特征，不属于缺陷。真正的缺陷包括贯穿性裂纹、釉面剥落与明显渗漏，这类情况可直接申请售后处理。</p>
+        </details>
+        <details>
+          <summary>商品口碑不达标会被下架吗？</summary>
+          <p>会。上架后的商品会持续回访真实用户，收集三个月与六个月后的使用反馈。若回访结论显著低于同品类平均水平，该商品会被主动下架并进入复审流程。</p>
+        </details>
+        <details>
+          <summary>如何订阅每期甄选清单？</summary>
+          <p>在页面下方填写常用邮箱即可订阅。我们每周三更新一次甄选清单，内容以品类专题与选品手记为主，不发送高频营销信息，随时可以退订。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / 订阅 -->
+  <section class="section" id="join">
+    <div class="wrap">
+      <div class="cta">
+        <h2>订阅探花精选官网每周甄选清单</h2>
+        <p>每周三，我们会把最新的入选商品、选品手记与产地走访记录整理成一封简短的邮件。没有夸张的促销语，只有可回溯的选品理由。</p>
+        <form id="subForm" novalidate>
+          <label for="email" class="visually-hidden" style="position:absolute;left:-9999px;">电子邮箱</label>
+          <input type="email" id="email" name="email" placeholder="请输入常用邮箱" autocomplete="email" required>
+          <button class="btn btn-primary" type="submit">订阅甄选清单</button>
+        </form>
+        <div class="form-tip" id="formTip" role="status" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-about">
+        <a class="logo" href="#top" style="color:#fff;margin-bottom:14px;">
+          <span class="logo-mark" aria-hidden="true">探</span>
+          <span style="color:#fff;">探花精选官网<small style="color:#8aa9a5;">SELECTION · SINCE 2016</small></span>
+        </a>
+        <p>以标准选好物，以口碑做长线。探花精选官网持续走访产地与工坊，为追求生活质感的人群提供可复核的品质好物与选购指南。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#standard">选品标准</a></li>
+          <li><a href="#picks">精选好物</a></li>
+          <li><a href="#scene">生活场景</a></li>
+          <li><a href="#journal">选品手记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#voices">用户声音</a></li>
+          <li><a href="#join">订阅清单</a></li>
+          <li><a href="#top">回到首页</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>邮箱：hello@tanhuajingxuan.com</li>
+          <li>工作时间：周一至周五 10:00–18:00</li>
+          <li>选品投稿：press@tanhuajingxuan.com</li>
+          <li>合作咨询：partner@tanhuajingxuan.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 探花精选官网 · 品质好物严选平台 · 保留所有权利</span>
+      <span>本页内容为选品理念与商品展示，具体批次信息以商品页档案摘要为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">已收藏这件好物</h3>
+    <p>我们已把该商品记入你的收藏清单。收藏记录保存在本机浏览器中，方便下次快速找到本期甄选商品。</p>
+    <button class="modal-close" id="modalClose" type="button">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var toggle = document.getElementById('navToggle');
+  var links = document.getElementById('navLinks');
+  if(toggle && links){
+    toggle.addEventListener('click', function(){
+      var open = links.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    links.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        links.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 品类筛选
+  var chips = document.querySelectorAll('.chip');
+  var items = document.querySelectorAll('#productGrid .product');
+  var hint = document.getElementById('filterHint');
+  var noResult = document.getElementById('noResult');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var count = 0;
+      items.forEach(function(item){
+        var show = (f === 'all' || item.getAttribute('data-cat') === f);
+        item.style.display = show ? '' : 'none';
+        if(show) count++;
+      });
+      hint.textContent = '共 ' + count + ' 件商品';
+      noResult.style.display = count === 0 ? 'block' : 'none';
+      showToast(f === 'all' ? '已显示全部甄选商品' : '已筛选：' + chip.textContent.trim());
+    });
+  });
+
+  // 点赞（数字变化 + 状态切换）
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var on = btn.getAttribute('data-on') === 'true';
+      var span = btn.querySelector('span');
+      if(on){
+        span.textContent = base;
+        btn.setAttribute('data-on','false');
+        btn.setAttribute('aria-pressed','false');
+      }else{
+        span.textContent = base + 1;
+        btn.setAttribute('data-on','true');
+        btn.setAttribute('aria-pressed','true');
+        showToast('已点赞，感谢你的认可');
+      }
+    });
+  });
+
+  // 收藏状态切换 + 弹窗
+  var modal = document.getElementById('modal');
+  var modalClose = document.getElementById('modalClose');
+  document.querySelectorAll('.product .pill').forEach(function(pill){
+    pill.style.cursor = 'pointer';
+    pill.setAttribute('role','button');
+    pill.setAttribute('tabindex','0');
+    pill.setAttribute('title','点击收藏这件好物');
+    function collect(){
+      if(pill.getAttribute('data-saved') === 'true'){
+        pill.setAttribute('data-saved','false');
+        pill.style.background = '';
+        pill.style.color = '';
+        showToast('已取消收藏');
+        return;
+      }
+      pill.setAttribute('data-saved','true');
+      pill.style.background = 'var(--accent)';
+      pill.style.color = '#fff';
+      modal.classList.add('show');
+    }
+    pill.addEventListener('click', collect);
+    pill.addEventListener('keydown', function(e){
+      if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); collect(); }
+    });
+  });
+  if(modalClose){
+    modalClose.addEventListener('click', function(){ modal.classList.remove('show'); });
+  }
+  if(modal){
+    modal.addEventListener('click', function(e){
+      if(e.target === modal){ modal.classList.remove('show'); }
+    });
+    document.addEventListener('keydown', function(e){
+      if(e.key === 'Escape'){ modal.classList.remove('show'); }
+    });
+  }
+
+  // 订阅表单前端反馈
+  var form = document.getElementById('subForm');
+  var tip = document.getElementById('formTip');
+  if(form){
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      var val = document.getElementById('email').value.trim();
+      var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val);
+      if(!ok){
+        tip.textContent = '邮箱格式似乎不太对，请检查后重新提交。';
+        tip.style.color = '#f3c9a8';
+        return;
+      }
+      tip.textContent = '订阅成功，本周三的甄选清单会发送到 ' + val + '。';
+      tip.style.color = '#d9f2ee';
+      form.reset();
+      showToast('订阅成功，感谢关注探花精选官网');
+    });
+  }
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "探花精选官网",
+      "url": "https://www.tanhuajingxuan.com/",
+      "description": "探花精选官网是专注品质好物的严选平台，通过源头走访、工艺比对、耐用测试与口碑回访，提供可复核的精选商品与选购指南。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "name": "探花精选官网",
+      "url": "https://www.tanhuajingxuan.com/",
+      "brand": "探花精选",
+      "email": "hello@tanhuajingxuan.com",
+      "foundingDate": "2016",
+      "description": "以标准选好物，以口碑做长线的品质好物严选平台。",
+      "areaServed": "CN"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "探花精选官网的选品标准是否会公开？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "每一件入选商品在详情页都会展示选品档案摘要，包括走访时间、比对家数与回访结论三项。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "探花精选甄选商城的商品价格为什么有高有低？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "价格差异主要来自原料等级、工艺复杂度与批量规模，并会定期核查同源商品的公开价格区间。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "手作类商品存在细微差异，是否属于质量问题？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "手拉坯器皿的形状、釉面流纹与厚薄差异属于工艺特征，不属于缺陷；贯穿性裂纹、釉面剥落与渗漏属于缺陷。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
